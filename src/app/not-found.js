@@ -1,0 +1,1 @@
+import {Cta,Wrap,Heading} from "../components/UI";export default function NotFound(){return <Wrap className="py-24"><Heading>That page is off the menu.</Heading><p className="mt-4 mb-7">Find your way back to our catering services.</p><Cta href="/">Back home</Cta></Wrap>}
